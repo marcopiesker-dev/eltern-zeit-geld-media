@@ -15,3 +15,6 @@ Figuren: Vater mit grüner Strickjacke, kleine Tochter mit zwei Zöpfchen, in zw
 | 07-baby-elternzeit.jpg | Vater hält schlafendes Baby | Elterngeld, Elternzeit, Geburt |
 | 08-haushaltsbudget.jpg | Familie plant am Küchentisch | Haushaltsbuch, Budget, Familienkasse |
 | 09-einkauf.jpg | Vater und Kind im Supermarkt | Einkauf, Preise, Alltagskosten |
+| 10-alltag-zeit.jpg | Vater mit Wäschekorb, Kind reicht Handtuch, Uhr an der Wand | Alltag, Zeit sparen, Routinen, Haushalt |
+| 11-post-bescheid.jpg | Vater liest Brief am Briefkasten, Kind schaut hoch | Bescheide, Post vom Amt, Briefe, Antworten abwarten |
+| 12-familie.jpg | Familie liest zusammen auf dem Sofa | Familie allgemein, Zeit zusammen, Vorsorge, Rückblick |
